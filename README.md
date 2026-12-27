@@ -1,4 +1,4 @@
-# Retro Club Drive – 1.2.1 (testversie)
+# Retro Club Drive – 1.2.2 (testversie)
 
 Een onafhankelijk hobbyproject van **vv4r3zg0d**. Suggesties, verbeterpunten en feedback zijn welkom.
 
@@ -68,3 +68,8 @@ Een Linux build zonder externe AndroidX-dependencies: installeer Java JDK en And
 
 - De interne Android-pakketnaam is gewijzigd naar `be.vv4r3zg0d.globedrive`. Deze versie wordt als afzonderlijke app geïnstalleerd; eerdere favorieten en instellingen worden niet automatisch overgenomen. Gebruik de oude versie niet meer voor nieuwe installaties.
 - Functioneel dezelfde meertalige app als 1.2.0.
+
+## 1.2.2 – logo
+
+- Geel-zwart smiley-logo zonder magenta lijn. De rest van de RetroHouse-kleurstelling blijft behouden.
+- Updates vanaf versie 1.2.1 behouden de appgegevens; een installatie vanaf 1.2.0 gebruikt de nieuwe pakketnaam.
