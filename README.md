@@ -2,11 +2,11 @@
 
 Independent Android and Android Auto media app for RetroHouse. Hobby project by **vv4r3zg0d** — not affiliated with RetroHouse.
 
-**Latest: [v2.4.0](../../releases/latest)** · [Download APK](../../releases/download/v2.4.0/Retro-Club-Drive-v2.4.0.apk) · [Full source ZIP](../../releases/download/v2.4.0/Retro-Club-Drive-v2.4.0-source.zip)
+**Latest: [v2.4.1](../../releases/latest)** · [Download APK](../../releases/download/v2.4.1/Retro-Club-Drive-v2.4.1.apk) · [Full source ZIP](../../releases/download/v2.4.1/Retro-Club-Drive-v2.4.1-source.zip)
 
 ## Nederlands
 
-- Kies in **Menu → Streaming-speler** tussen de bestaande webspeler (standaard) en de eigen Media3-speler. Bij een expliciet gekozen individuele set kan Media3 tijdens een tijdelijke, officieel toegestane download afspelen. Tijdelijke audiobestanden worden na afloop, stoppen of vervangen verwijderd; achtergebleven tijdelijke bestanden worden bij de volgende appstart opgeruimd.
+- Kies in **Menu → Streaming-speler** tussen de bestaande webspeler (standaard) en de eigen Media3-speler. Bij een expliciet gekozen individuele set kan Media3 tijdens een tijdelijke, officieel toegestane download afspelen. Na afloop, stoppen of vervangen: favorieten blijven bewaard in Mijn sets; andere tijdelijke audiobestanden worden verwijderd. Onderbroken favoriete sets blijven als gedeeltelijke download bewaard en zijn handmatig te hervatten. Geen tweede download. Achtergebleven niet-favoriete tijdelijke data wordt bij de volgende appstart opgeruimd.
 - Mijn sets: afzonderlijk bewaarde downloads, offline afspelen, hervatten, favorieten en verwijderen. Geen bulkdownloads of automatische downloads; één transfer tegelijk, met aanvraaginterval en serverbackoff.
 - Retro cassette, LED-setnaam, clubfoto/flyer indien beschikbaar, instelbare Android Auto-hoes, vijfbandige equalizer, downloadstatus en snelheid, audio-uitgangskeuze, NL/FR/EN.
 - Nonstop en Tijdcapsule blijven de bestaande aparte webmodi. De native streamingkeuze geldt voor individuele sets op telefoon en Android Auto. De auto bepaalt de presentatie en beschikbare knoppen.
@@ -19,7 +19,7 @@ Independent Android and Android Auto media app for RetroHouse. Hobby project by 
 
 ## Français
 
-- Menu → Lecteur de streaming : lecteur web existant (par défaut) ou lecteur natif Media3. Pour chaque set choisi explicitement, un téléchargement temporaire autorisé permet la lecture au fur et à mesure ; les octets temporaires sont supprimés à la fin, à l'arrêt ou au remplacement.
+- Menu → Lecteur de streaming : lecteur web existant (par défaut) ou lecteur natif Media3. Pour chaque set choisi explicitement, un téléchargement temporaire autorisé permet la lecture au fur et à mesure ; à la fin, à l’arrêt ou au remplacement, les favoris sont conservés dans Mes sets et les autres données temporaires sont supprimées. Les favoris interrompus restent des téléchargements partiels à reprendre manuellement, sans second téléchargement pour la conservation.
 - Mes sets : téléchargements conservés séparément, lecture hors ligne, favoris, reprise et suppression. Pas de téléchargement automatique ou en masse. Un seul transfert à la fois, délai et attente imposés par le serveur respectés.
 - Cassette rétro, titre LED, photo/flyer disponible, pochette Android Auto, égaliseur cinq bandes, progression/vitesse et sortie audio. Nonstop et Capsule temporelle restent des modes web séparés.
 - Installation : téléchargez l'APK de la dernière version (Android 9+). Autorisez temporairement l'installation depuis cette source si nécessaire. Pour Android Auto, touchez dix fois les informations de version dans ses paramètres, activez Sources inconnues dans les paramètres développeur, puis reconnectez le téléphone. Testez à l'arrêt.
@@ -27,7 +27,7 @@ Independent Android and Android Auto media app for RetroHouse. Hobby project by 
 
 ## English
 
-- Menu → Streaming player: existing web player (default) or native Media3 player. An individually selected set can play during its explicitly authorized temporary download. Temporary audio is deleted on end, stop or replacement; orphaned temporary data is cleaned on the next launch.
+- Menu → Streaming player: existing web player (default) or native Media3 player. An individually selected set can play during its explicitly authorized temporary download. On end, stop or replacement, favorites are kept in My sets; other temporary audio is deleted. Interrupted favorites remain as partial downloads for manual resumption. Retention requires no second download. Orphaned non-favorite temporary data is cleaned on the next launch.
 - My sets: separately saved downloads, offline playback, favorites, resume and deletion. No automated or bulk downloads; one transfer, request interval and server backoff.
 - Retro cassette, LED set title, available club photo/flyer, Android Auto cover, five-band EQ, download speed/progress and audio output picker. Nonstop and Time Capsule remain separate web modes.
 - Install the APK from the latest release on Android 9+. Temporarily allow installation from this source if prompted. For Android Auto sideloading, tap version information ten times in Android Auto settings, enable Unknown sources in Developer settings, reconnect the phone and check Customize launcher. Configure and test while parked.
