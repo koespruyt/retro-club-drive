@@ -1,71 +1,41 @@
 # Retro Club Drive
 
-Independent Android Auto media player for the official [RetroHouse](https://retrohouse.net/) car player. Hobby project by **vv4r3zg0d**. Suggestions and feedback are welcome!
+Independent Android and Android Auto media app for RetroHouse. Hobby project by **vv4r3zg0d** — not affiliated with RetroHouse.
 
-**Latest v1.0.2:** [Download APK](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.2/Retro-Club-Drive-v1.0.2.apk) · [Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.2/Retro-Club-Drive-v1.0.2-source.zip)
-
-**Previous version v1.0.0:** [APK](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.0/Retro-Club-Drive-v1.0.0.apk) · [Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.0/Retro-Club-Drive-v1.0.0-source.zip)
+**Latest: [v2.4.0](../../releases/latest)** · [Download APK](../../releases/download/v2.4.0/Retro-Club-Drive-v2.4.0.apk) · [Full source ZIP](../../releases/download/v2.4.0/Retro-Club-Drive-v2.4.0-source.zip)
 
 ## Nederlands
 
-**Let op:** v1.0.2 is een update van v1.0.1: de app heet nu Retro Club Drive, zonder Test. De installatie van v1.0.0 blijft afzonderlijk. Stop de oude app. De beheerder heeft v1.0.1 getest en vrijgegeven. De invloed op de bezoekersteller is nog niet gemeten.
-
-Blader door clubs, jaren en sets. Speel muziek af met Android Auto-bediening, clubfoto's, favorieten, luistergeschiedenis, tijdcapsule en een optionele equalizer. Nederlands, Frans en Engels.
-
-**Nieuw in 1.0.1:** Minder verkeer naar RetroHouse: zeven dagen lokale cataloguscache, hergebruik van de normale app-sessie, clubfoto’s lokaal gedurende 30 dagen, beperkte aanvraagfrequentie, geen onnodige pagina-herladingen en na 60 seconden pauze wordt de webpagina gesloten.
+- Kies in **Menu → Streaming-speler** tussen de bestaande webspeler (standaard) en de eigen Media3-speler. Bij een expliciet gekozen individuele set kan Media3 tijdens een tijdelijke, officieel toegestane download afspelen. Tijdelijke audiobestanden worden na afloop, stoppen of vervangen verwijderd; achtergebleven tijdelijke bestanden worden bij de volgende appstart opgeruimd.
+- Mijn sets: afzonderlijk bewaarde downloads, offline afspelen, hervatten, favorieten en verwijderen. Geen bulkdownloads of automatische downloads; één transfer tegelijk, met aanvraaginterval en serverbackoff.
+- Retro cassette, LED-setnaam, clubfoto/flyer indien beschikbaar, instelbare Android Auto-hoes, vijfbandige equalizer, downloadstatus en snelheid, audio-uitgangskeuze, NL/FR/EN.
+- Nonstop en Tijdcapsule blijven de bestaande aparte webmodi. De native streamingkeuze geldt voor individuele sets op telefoon en Android Auto. De auto bepaalt de presentatie en beschikbare knoppen.
 
 ### Installeren
-1. Download de APK bij de [nieuwste release](../../releases/latest) en open het bestand op je Android-telefoon (Android 9 of hoger).
-2. Sta indien gevraagd tijdelijk installatie uit deze bron toe en installeer de app. Je kunt deze toestemming daarna weer intrekken.
-3. Open Retro Club Drive op je telefoon en kies een club, jaar en set.
-4. Open Android Auto-instellingen, tik tien keer op de versiegegevens om ontwikkelaarsmodus te activeren. Kies ⋮ → Ontwikkelaarsinstellingen → Onbekende bronnen.
-5. Verbind je telefoon opnieuw met Android Auto. Kies Retro Club Drive in de lijst met muziekapps; controleer zo nodig Launcher aanpassen.
-6. Test de functies terwijl je geparkeerd staat. De equalizer, artwork en afspeelbediening kunnen per apparaat verschillen.
+1. Download de APK uit de nieuwste release en installeer deze op Android 9 of hoger. Sta zo nodig tijdelijk installatie uit deze bron toe; trek de toestemming daarna weer in.
+2. De APK werkt als update van v1.0.1/v1.0.2 en de overeenkomstig ondertekende 2.x-testbuilds. v1.0.0 blijft afzonderlijk geïnstalleerd; stop het oude exemplaar.
+3. Voor sideload in Android Auto: tik tienmaal op de versiegegevens in de instellingen van Android Auto, kies ⋮ → Ontwikkelaarsinstellingen → Onbekende bronnen. Verbind opnieuw en controleer Launcher aanpassen.
+4. Configureer en test terwijl je geparkeerd staat. De equalizer en audio-uitgang hangen af van toestel en auto.
 
 ## Français
 
-**Attention :** v1.0.2 met à jour v1.0.1 et retire « Test » du nom affiché. L’installation de v1.0.0 reste distincte. Arrêtez l’ancienne application. La version v1.0.1 a été testée et approuvée par le mainteneur. L’effet sur le compteur de visiteurs n’a pas encore été mesuré.
-
-Parcourez les clubs, les années et les sets. Profitez des commandes Android Auto, des photos des clubs, des favoris, de l'historique, de la capsule temporelle et d'un égaliseur facultatif. Disponible en français, néerlandais et anglais.
-
-**Version 1.0.1 :** Moins de trafic : catalogue local pendant sept jours, session ordinaire réutilisée, images en cache pendant 30 jours, requêtes espacées, pas de rechargement superflu et fermeture de la page après 60 secondes de pause.
-
-### Installation
-1. Téléchargez l'APK depuis la [dernière version](../../releases/latest) et ouvrez-le sur votre téléphone Android (Android 9 ou supérieur).
-2. Autorisez temporairement l'installation depuis cette source si nécessaire. Vous pouvez retirer cette autorisation après l'installation.
-3. Ouvrez Retro Club Drive et sélectionnez un club, une année et un set.
-4. Dans les paramètres Android Auto, touchez dix fois les informations de version. Ouvrez le menu ⋮ → Paramètres développeur → Sources inconnues.
-5. Reconnectez votre téléphone à Android Auto et sélectionnez Retro Club Drive dans les applications musicales. Si nécessaire, vérifiez la personnalisation du lanceur.
-6. Testez le fonctionnement à l'arrêt. L'égaliseur, les images et les commandes disponibles dépendent de l'appareil.
+- Menu → Lecteur de streaming : lecteur web existant (par défaut) ou lecteur natif Media3. Pour chaque set choisi explicitement, un téléchargement temporaire autorisé permet la lecture au fur et à mesure ; les octets temporaires sont supprimés à la fin, à l'arrêt ou au remplacement.
+- Mes sets : téléchargements conservés séparément, lecture hors ligne, favoris, reprise et suppression. Pas de téléchargement automatique ou en masse. Un seul transfert à la fois, délai et attente imposés par le serveur respectés.
+- Cassette rétro, titre LED, photo/flyer disponible, pochette Android Auto, égaliseur cinq bandes, progression/vitesse et sortie audio. Nonstop et Capsule temporelle restent des modes web séparés.
+- Installation : téléchargez l'APK de la dernière version (Android 9+). Autorisez temporairement l'installation depuis cette source si nécessaire. Pour Android Auto, touchez dix fois les informations de version dans ses paramètres, activez Sources inconnues dans les paramètres développeur, puis reconnectez le téléphone. Testez à l'arrêt.
+- Mise à jour des versions v1.0.1/v1.0.2 et 2.x signées avec la même clé ; v1.0.0 reste une installation séparée.
 
 ## English
 
-**Note:** v1.0.2 updates v1.0.1 and removes “Test” from the displayed app name. v1.0.0 remains a separate installation. Stop the old app. v1.0.1 was tested and approved for release by the maintainer. The impact on the visitor counter has not been measured.
+- Menu → Streaming player: existing web player (default) or native Media3 player. An individually selected set can play during its explicitly authorized temporary download. Temporary audio is deleted on end, stop or replacement; orphaned temporary data is cleaned on the next launch.
+- My sets: separately saved downloads, offline playback, favorites, resume and deletion. No automated or bulk downloads; one transfer, request interval and server backoff.
+- Retro cassette, LED set title, available club photo/flyer, Android Auto cover, five-band EQ, download speed/progress and audio output picker. Nonstop and Time Capsule remain separate web modes.
+- Install the APK from the latest release on Android 9+. Temporarily allow installation from this source if prompted. For Android Auto sideloading, tap version information ten times in Android Auto settings, enable Unknown sources in Developer settings, reconnect the phone and check Customize launcher. Configure and test while parked.
+- Updates v1.0.1/v1.0.2 and 2.x builds with the same signing certificate; v1.0.0 is a separate installation.
 
-Browse clubs, years and sets. Enjoy Android Auto media controls, club photos, favourites, listening history, time capsule and an optional equalizer. Available in English, Dutch and French.
+## Privacy, build & status
 
-**Version 1.0.1:** Reduced provider traffic: seven-day parsed catalog cache, reused first-party app session, 30-day artwork cache, paced native requests, re-use of the current player page, and idle page release after 60 seconds.
-
-### Installation
-1. Download the APK from the [latest release](../../releases/latest) and open it on your Android phone (Android 9 or later).
-2. If prompted, temporarily allow installation from this source. You can revoke this permission afterwards.
-3. Open Retro Club Drive and select a club, year and set.
-4. In Android Auto settings, tap the version information ten times to enable developer mode. In the ⋮ menu, select Developer settings → Unknown sources.
-5. Reconnect your phone to Android Auto and select Retro Club Drive in the music app list. Check Customize launcher if necessary.
-6. Test the app while parked. Equalizer, artwork and playback controls depend on your device.
-
-## Privacy & status
-
-- Uses the official RetroHouse player; no bundled audio, audio downloads or separate streaming server.
-- Preferences, favourites and listening history are stored locally. No account is required by this app.
-- Independent, non-official project. APK signature and automated tests verified; the maintainer tested and approved v1.0.1. v1.0.2 changes only the displayed name and version metadata. Sideloaded build, not a Google Play release. Android Auto determines the car display and supported controls. Equalizer support varies by device.
-- Configure only while parked. Use the supported media controls while driving.
-
-## Source & build
-
-Source: ZIP attached to each release. Install JDK and Android SDK platform android-35 + build-tools 35.0.0, set `ANDROID_HOME` and run `./build.sh`. If needed, set `ECJ_JAR` to Eclipse ECJ. Run `node tests/bridge.test.js` to test the simulated player bridge. The APK is signed with a local debug key; installation over an older build requires matching package and signing key.
-
-
-### Side-by-side build
-
-Use the original Drive signing key for the normal package. To build for the current published package, run `SIDE_BY_SIDE=1 ANDROID_HOME=... KEYSTORE=... ./build.sh`. This produces the published package `be.vv4r3zg0d.globedrive.test`; it updates v1.0.1 when signed with the same key, but will not overwrite v1.0.0. Stop using the old app while comparing traffic. The exact effect on the provider's online-visitor counter is not established without provider logs. No internet audio was fetched for validation.
+- No bundled audio. Downloads are limited to explicitly selected sets using the official authorization flow. Please follow RetroHouse's download/sharing terms. Audio source URLs and cookies are not retained in the local set index.
+- Preferences, favourites, history and selected local audio remain on the device. Existing traffic throttling and catalog/artwork caching are retained.
+- The APK is a signed sideload release; not a Google Play release. Build, APK signature and local automated checks passed. Live RetroHouse playback, real-device cleanup and exact Android Auto display are not independently validated by those tests.
+- The complete buildable Android project is in the release's named source ZIP. Extract it, install a JDK and Android SDK platform 35/build-tools 35.0.0, set ANDROID_HOME and run `./gradlew :app:assembleDebug` (or `./build.sh`). Use the original signing key to update an existing installation. Signing keys are not included. Native package: `be.vv4r3zg0d.globedrive.test`. Run `bash tests/run-host-tests.sh` for local checks.
