@@ -11,7 +11,7 @@
 
 Independent Android and Android Auto media app for RetroHouse. Hobby project by **vv4r3zg0d** — not affiliated with RetroHouse.
 
-**Latest: [v2.4.1](../../releases/latest)** · [Download APK](../../releases/download/v2.4.1/Retro-Club-Drive-v2.4.1.apk) · [Full source ZIP](../../releases/download/v2.4.1/Retro-Club-Drive-v2.4.1-source.zip)
+**Latest: [v2.4.3](../../releases/latest)** · [Download APK](../../releases/download/v2.4.3/Retro-Club-Drive-v2.4.3.apk) · [Full source ZIP](../../releases/download/v2.4.3/Retro-Club-Drive-v2.4.3-source.zip)
 
 ## Nederlands
 
