@@ -2,13 +2,13 @@
 
 Independent Android Auto media player for the official [RetroHouse](https://retrohouse.net/) car player. Hobby project by **vv4r3zg0d**. Suggestions and feedback are welcome!
 
-**Latest v1.0.1:** [Download APK](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.1/Retro-Club-Drive-v1.0.1-test.apk) · [Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.1/Retro-Club-Drive-v1.0.1-source.zip)
+**Latest v1.0.2:** [Download APK](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.2/Retro-Club-Drive-v1.0.2.apk) · [Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.2/Retro-Club-Drive-v1.0.2-source.zip)
 
 **Previous version v1.0.0:** [APK](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.0/Retro-Club-Drive-v1.0.0.apk) · [Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v1.0.0/Retro-Club-Drive-v1.0.0-source.zip)
 
 ## Nederlands
 
-**Let op:** v1.0.1 installeert naast v1.0.0 en vervangt de oude app niet. Stop de oude app. De beheerder heeft de versie getest en vrijgegeven. De invloed op de bezoekersteller is nog niet gemeten.
+**Let op:** v1.0.2 is een update van v1.0.1: de app heet nu Retro Club Drive, zonder Test. De installatie van v1.0.0 blijft afzonderlijk. Stop de oude app. De beheerder heeft v1.0.1 getest en vrijgegeven. De invloed op de bezoekersteller is nog niet gemeten.
 
 Blader door clubs, jaren en sets. Speel muziek af met Android Auto-bediening, clubfoto's, favorieten, luistergeschiedenis, tijdcapsule en een optionele equalizer. Nederlands, Frans en Engels.
 
@@ -24,7 +24,7 @@ Blader door clubs, jaren en sets. Speel muziek af met Android Auto-bediening, cl
 
 ## Français
 
-**Attention :** v1.0.1 s’installe séparément de v1.0.0. Arrêtez l’ancienne application. La version a été testée et approuvée par le mainteneur. L’effet sur le compteur de visiteurs n’a pas encore été mesuré.
+**Attention :** v1.0.2 met à jour v1.0.1 et retire « Test » du nom affiché. L’installation de v1.0.0 reste distincte. Arrêtez l’ancienne application. La version v1.0.1 a été testée et approuvée par le mainteneur. L’effet sur le compteur de visiteurs n’a pas encore été mesuré.
 
 Parcourez les clubs, les années et les sets. Profitez des commandes Android Auto, des photos des clubs, des favoris, de l'historique, de la capsule temporelle et d'un égaliseur facultatif. Disponible en français, néerlandais et anglais.
 
@@ -40,7 +40,7 @@ Parcourez les clubs, les années et les sets. Profitez des commandes Android Aut
 
 ## English
 
-**Note:** v1.0.1 installs alongside v1.0.0 instead of replacing it. Stop the old app. Tested and approved for release by the maintainer. The impact on the visitor counter has not been measured.
+**Note:** v1.0.2 updates v1.0.1 and removes “Test” from the displayed app name. v1.0.0 remains a separate installation. Stop the old app. v1.0.1 was tested and approved for release by the maintainer. The impact on the visitor counter has not been measured.
 
 Browse clubs, years and sets. Enjoy Android Auto media controls, club photos, favourites, listening history, time capsule and an optional equalizer. Available in English, Dutch and French.
 
@@ -58,7 +58,7 @@ Browse clubs, years and sets. Enjoy Android Auto media controls, club photos, fa
 
 - Uses the official RetroHouse player; no bundled audio, audio downloads or separate streaming server.
 - Preferences, favourites and listening history are stored locally. No account is required by this app.
-- Independent, non-official project. APK signature and automated tests verified; tested and approved for release by the maintainer. Sideloaded build, not a Google Play release. Android Auto determines the car display and supported controls. Equalizer support varies by device.
+- Independent, non-official project. APK signature and automated tests verified; the maintainer tested and approved v1.0.1. v1.0.2 changes only the displayed name and version metadata. Sideloaded build, not a Google Play release. Android Auto determines the car display and supported controls. Equalizer support varies by device.
 - Configure only while parked. Use the supported media controls while driving.
 
 ## Source & build
@@ -68,4 +68,4 @@ Source: ZIP attached to each release. Install JDK and Android SDK platform andro
 
 ### Side-by-side build
 
-Use the original Drive signing key for the normal package. For a separate local test installation, run `SIDE_BY_SIDE=1 ANDROID_HOME=... KEYSTORE=... ./build.sh`. This produces the test package `be.vv4r3zg0d.globedrive.test`; it will not overwrite the old app. Stop using the old app while comparing traffic. The exact effect on the provider's online-visitor counter is not established without provider logs. No internet audio was fetched for validation.
+Use the original Drive signing key for the normal package. To build for the current published package, run `SIDE_BY_SIDE=1 ANDROID_HOME=... KEYSTORE=... ./build.sh`. This produces the published package `be.vv4r3zg0d.globedrive.test`; it updates v1.0.1 when signed with the same key, but will not overwrite v1.0.0. Stop using the old app while comparing traffic. The exact effect on the provider's online-visitor counter is not established without provider logs. No internet audio was fetched for validation.
