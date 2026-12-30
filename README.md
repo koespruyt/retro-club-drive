@@ -2,11 +2,11 @@
 
 ## Met dank aan RetroHouse / Remerciements / Acknowledgements
 
-**NL:** Retro Club Drive is een onafhankelijke, onofficiële app die gebruikmaakt van [retrohouse.net](https://retrohouse.net/). Een dikke merci aan het RetroHouse-team voor het bewaren en delen van de Belgische clubgeschiedenis, de prachtige sets, flyers en foto's. Bezoek vooral ook de originele website! Retro Club Drive is een hobbyproject en is niet verbonden aan of goedgekeurd door RetroHouse. Alle rechten blijven bij de respectieve rechthebbenden.
+**NL:** Retro Club Drive is een onafhankelijke, onofficiële app die gebruikmaakt van [retrohouse.net](https://retrohouse.net/). Met oprechte dank aan het RetroHouse-team voor het bewaren en toegankelijk maken van de Belgische clubgeschiedenis, de prachtige sets, flyers en foto's. Bezoek vooral ook de originele website! Retro Club Drive is een hobbyproject en is niet verbonden aan of goedgekeurd door RetroHouse. Alle rechten blijven bij de respectieve rechthebbenden.
 
-**FR :** Retro Club Drive est une application indépendante et non officielle qui utilise [retrohouse.net](https://retrohouse.net/). Un grand merci à l'équipe RetroHouse pour la préservation et le partage de l'histoire des clubs belges, des sets, des flyers et des photos. Visitez aussi le site original ! Ce projet amateur n'est ni affilié à RetroHouse ni approuvé par celui-ci. Tous les droits restent la propriété de leurs titulaires respectifs.
+**FR :** Retro Club Drive est une application indépendante et non officielle qui utilise [retrohouse.net](https://retrohouse.net/). Nos sincères remerciements à l'équipe RetroHouse pour la préservation et le partage de l'histoire des clubs belges, des sets, des flyers et des photos. Visitez aussi le site original ! Ce projet amateur n'est ni affilié à RetroHouse ni approuvé par celui-ci. Tous les droits restent la propriété de leurs titulaires respectifs.
 
-**EN:** Retro Club Drive is an independent, unofficial app that uses [retrohouse.net](https://retrohouse.net/). A huge thank you to the RetroHouse team for preserving and sharing Belgian club history, the amazing sets, flyers and photos. Please visit the original website too! This hobby project is not affiliated with or endorsed by RetroHouse. All rights remain with their respective owners.
+**EN:** Retro Club Drive is an independent, unofficial app that uses [retrohouse.net](https://retrohouse.net/). Our sincere thanks to the RetroHouse team for preserving and sharing Belgian club history, the amazing sets, flyers and photos. Please visit the original website too! This hobby project is not affiliated with or endorsed by RetroHouse. All rights remain with their respective owners.
 
 
 Independent Android and Android Auto media app for RetroHouse. Hobby project by **vv4r3zg0d** — not affiliated with RetroHouse.
