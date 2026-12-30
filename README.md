@@ -13,6 +13,27 @@ Independent Android and Android Auto media app for RetroHouse. Hobby project by 
 
 **Latest: [v2.4.4](../../releases/latest)** · [Download APK](../../releases/download/v2.4.4/Retro-Club-Drive-v2.4.4.apk) · [Full source ZIP](../../releases/download/v2.4.4/Retro-Club-Drive-v2.4.4-source.zip)
 
+## Screenshots / Aperçu / Preview
+
+| Android — telefoon / téléphone / phone | Android Auto — voorbeeld / concept |
+| :---: | :---: |
+| <img src="./phone-player.webp" width="260" alt="Retro Club Drive cassette player on Android" /> | <img src="./android-auto-concept.png" width="540" alt="Illustrative Android Auto cassette player in a car" /> |
+| Echte screenshot van een eerdere appversie / Capture réelle d'une version antérieure / Real screenshot of an earlier app version. | Ontwerpvoorbeeld, geen foto van de werkende app / Illustration, pas une capture réelle / Design concept, not a live screenshot. |
+
+De actuele weergave kan afwijken. Android Auto bepaalt de indeling en bediening. / L'affichage réel peut varier selon le véhicule. / Actual display and controls vary by vehicle and Android Auto version.
+
+## Android Auto — 10 × versie / version
+
+<img src="./android-auto-setup.png" width="900" alt="Illustrated guide: tap Version once, tap version and permission information ten times, confirm, then enable Unknown sources for sideload testing in Developer settings and reconnect while parked" />
+
+**NL:** Open op je gsm de Android Auto-instellingen. Ga naar **Over → Versie**, tik eenmaal om de informatie uit te klappen, tik daarna **10 keer** op de versie- en machtigingsinformatie en bevestig met OK. Open **⋮ → Ontwikkelaarsinstellingen → Onbekende bronnen** voor de sideload-test. Verbind opnieuw en controleer Launcher aanpassen. Test geparkeerd.
+
+**FR :** Dans les paramètres Android Auto du téléphone, ouvrez **À propos → Version**, puis touchez **10 fois** les informations sur les versions et autorisations. Confirmez avec OK. Dans **⋮ → Paramètres développeur**, activez **Sources inconnues** pour le test, reconnectez le téléphone et testez à l'arrêt.
+
+**EN:** In Android Auto settings, open **About → Version** to expand the details. Tap the **version and permission information 10 times**, confirm OK, then choose **⋮ → Developer settings → Unknown sources** for sideload testing. Reconnect and check Customize launcher. Test while parked.
+
+[Official Android Auto testing instructions](https://developer.android.com/training/cars/testing#test-real-vehicles) · Schéma illustratif / Schematic guide — disable developer options when no longer needed.
+
 ## Nederlands
 
 - Kies in **Menu → Streaming-speler** tussen de bestaande webspeler (standaard) en de eigen Media3-speler. Bij een expliciet gekozen individuele set kan Media3 tijdens een tijdelijke, officieel toegestane download afspelen. Na afloop, stoppen of vervangen: favorieten blijven bewaard in Mijn sets; andere tijdelijke audiobestanden worden verwijderd. Onderbroken favoriete sets blijven als gedeeltelijke download bewaard en zijn handmatig te hervatten. Geen tweede download. Achtergebleven niet-favoriete tijdelijke data wordt bij de volgende appstart opgeruimd.
