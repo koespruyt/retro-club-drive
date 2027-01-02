@@ -6,9 +6,17 @@ Onofficiële Android- en Android Auto-app voor [retrohouse.net](https://retrohou
 
 **[⬇ Download Retro-Club-Drive-v2.5.0.apk](https://github.com/koespruyt/retro-club-drive/releases/download/v2.5.0/Retro-Club-Drive-v2.5.0.apk)** — Android 9+ · [Release notes](https://github.com/koespruyt/retro-club-drive/releases/tag/v2.5.0) · [Volledige broncode / Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v2.5.0/Retro-Club-Drive-v2.5.0-source.zip)
 
-[Installeren](#installeren) · [Français](#français) · [English](#english)
+[Nederlands](#nederlands) · [Français](#français) · [English](#english) · [Installeren](#installeren)
 
-**Let op:** v2.5.0 gebruikt een nieuwe release-ondertekening en pakketnaam. Installeer deze versie naast de oude; favorieten, instellingen en downloads worden niet automatisch overgenomen. Controleer alles voordat je de oude app verwijdert. Dit is een testversie; werking op telefoon en Android Auto moet nog praktisch worden bevestigd.
+> **NL — Let op:** v2.5.0 heeft een nieuwe pakketnaam en releasecertificaat. Installeer naast de oude app; favorieten, instellingen en downloads worden niet automatisch overgenomen. Test eerst voordat je de oude app verwijdert.
+>
+> **FR — Attention :** nouveau nom de paquet et certificat de signature. Installez à côté de l’ancienne application ; favoris, réglages et téléchargements ne sont pas migrés automatiquement. Testez avant de supprimer l’ancienne.
+>
+> **EN — Important:** new package name and signing certificate. Install alongside the old app; favorites, settings and downloads are not automatically migrated. Test before removing the old app.
+
+**Pre-release / Préversion:** praktijktests op telefoon en Android Auto nog te bevestigen / tests sur téléphone et Android Auto à confirmer / real phone and Android Auto testing pending.
+
+**Broncode enkel ter inzage / Code source pour consultation uniquement / Source code for inspection only.** Alle rechten voorbehouden / Tous droits réservés / All rights reserved — [LICENSE](./LICENSE).
 
 ## Nieuw in v2.5.0
 
@@ -34,7 +42,7 @@ Onofficiële Android- en Android Auto-app voor [retrohouse.net](https://retrohou
 
 | Android — telefoon / téléphone / phone | Android Auto — ontwerpvoorbeeld / concept |
 | :---: | :---: |
-| <img src="./phone-player.webp" width="260" alt="Retro Club Drive cassette player" /> | <img src="./android-auto-concept.png" width="540" alt="Illustrative Android Auto concept" /> |
+| <img src="./phone-player.webp" width="260" alt="Retro Club Drive cassette player" /> | <img src="./android-auto-concept.webp" width="540" alt="Illustrative Android Auto concept" /> |
 | Echte screenshot van een eerdere appversie / Capture réelle d'une version antérieure / Real earlier screenshot. | Illustratie, geen echte screenshot / Illustration, pas une capture réelle / Design concept, not a live screenshot. |
 
 ## Nederlands
@@ -65,8 +73,9 @@ Onofficiële Android- en Android Auto-app voor [retrohouse.net](https://retrohou
 ## Privacy, source & status
 
 - No bundled audio; downloads are limited to individually selected sets through the authorized flow. Follow RetroHouse's terms. Preferences, favorites and audio remain on the device. Source URLs and cookies are not retained in the set index.
-- The full buildable Android project is available in the named **source ZIP** above. GitHub's automatic Source code archives contain only this repository snapshot (README and images), not the full project. APKs and source ZIPs are distributed as release assets, not committed to main.
+- The full buildable Android project is available in the named **source ZIP** above. GitHub's automatic Source code archives contain the repository documentation snapshot, not the full project. APKs and source ZIPs are distributed as release assets, not committed to main.
 - Build, APK signature verification and local automated tests passed. Full Android Lint could not run because a dependency was unavailable. Real-device playback and Android Auto are not yet validated. Not a Google Play release.
+- Original project source is provided for inspection only; all rights reserved. Third-party components retain their own licenses. See [LICENSE](./LICENSE).
 - Release package: `be.vv4r3zg0d.globedrive`. Release signing keys are not distributed. See the included build instructions and tests in the source ZIP.
 
 ## Met dank aan RetroHouse / Remerciements / Acknowledgements
