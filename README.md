@@ -1,71 +1,78 @@
 # Retro Club Drive
 
-## Met dank aan RetroHouse / Remerciements / Acknowledgements
+Onofficiële Android- en Android Auto-app voor [retrohouse.net](https://retrohouse.net/). / Application Android et Android Auto non officielle. / Independent, unofficial Android and Android Auto app.
 
-**NL:** Retro Club Drive is een onafhankelijke, onofficiële app die gebruikmaakt van [retrohouse.net](https://retrohouse.net/). Met oprechte dank aan het RetroHouse-team voor het bewaren en toegankelijk maken van de Belgische clubgeschiedenis, de prachtige sets, flyers en foto's. Bezoek vooral ook de originele website! Retro Club Drive is een hobbyproject en is niet verbonden aan of goedgekeurd door RetroHouse. Alle rechten blijven bij de respectieve rechthebbenden.
+## Download v2.5.0 — pre-release
 
-**FR :** Retro Club Drive est une application indépendante et non officielle qui utilise [retrohouse.net](https://retrohouse.net/). Nos sincères remerciements à l'équipe RetroHouse pour la préservation et le partage de l'histoire des clubs belges, des sets, des flyers et des photos. Visitez aussi le site original ! Ce projet amateur n'est ni affilié à RetroHouse ni approuvé par celui-ci. Tous les droits restent la propriété de leurs titulaires respectifs.
+**[⬇ Download Retro-Club-Drive-v2.5.0.apk](https://github.com/koespruyt/retro-club-drive/releases/download/v2.5.0/Retro-Club-Drive-v2.5.0.apk)** — Android 9+ · [Release notes](https://github.com/koespruyt/retro-club-drive/releases/tag/v2.5.0) · [Volledige broncode / Source ZIP](https://github.com/koespruyt/retro-club-drive/releases/download/v2.5.0/Retro-Club-Drive-v2.5.0-source.zip)
 
-**EN:** Retro Club Drive is an independent, unofficial app that uses [retrohouse.net](https://retrohouse.net/). Our sincere thanks to the RetroHouse team for preserving and sharing Belgian club history, the amazing sets, flyers and photos. Please visit the original website too! This hobby project is not affiliated with or endorsed by RetroHouse. All rights remain with their respective owners.
+[Installeren](#installeren) · [Français](#français) · [English](#english)
 
+**Let op:** v2.5.0 gebruikt een nieuwe release-ondertekening en pakketnaam. Installeer deze versie naast de oude; favorieten, instellingen en downloads worden niet automatisch overgenomen. Controleer alles voordat je de oude app verwijdert. Dit is een testversie; werking op telefoon en Android Auto moet nog praktisch worden bevestigd.
 
-Independent Android and Android Auto media app for RetroHouse. Hobby project by **vv4r3zg0d** — not affiliated with RetroHouse.
+## Nieuw in v2.5.0
 
-**Latest: [v2.4.6](../../releases/latest)** · [Download APK](../../releases/download/v2.4.6/Retro-Club-Drive-v2.4.6.apk) · [Full source ZIP](../../releases/download/v2.4.6/Retro-Club-Drive-v2.4.6-source.zip)
+- Hervatten van de laatste bewaarde set na heropenen verbeterd.
+- Tijdelijke streams worden niet meer na twee minuten pauze gewist.
+- Eigen speler hervat na tijdelijk audiofocusverlies (bijv. navigatiemelding), tenzij je zelf pauzeerde.
+- Betere bewaring van favorieten en gedeeltelijke downloads, en herstel van een beschadigde setindex.
+- Betere verwerking van lange downloads, scherm uit en terugkeer naar de app.
+- Release-APK zonder debugmodus, met eigen releasecertificaat.
+
+## Installeren
+
+1. Download het APK-bestand hierboven op je Android 9+-telefoon. Installeer het; sta zo nodig tijdelijk installatie uit deze bron toe en trek die toestemming daarna weer in.
+2. Start de nieuwe app en kies in **Menu → Streaming-speler** de webspeler of de eigen speler.
+3. Voor Android Auto: open de Android Auto-instellingen op de gsm, ga naar **Over → Versie**, tik eenmaal om de informatie uit te klappen en tik vervolgens tienmaal op de versie- en machtigingsinformatie. Bevestig en kies **⋮ → Ontwikkelaarsinstellingen → Onbekende bronnen** voor de sideload-test. Verbind opnieuw en controleer Launcher aanpassen.
+4. Test geparkeerd. Schakel ontwikkelaarsopties weer uit wanneer ze niet meer nodig zijn.
+
+<img src="./android-auto-setup.png" width="850" alt="Android Auto-installatie: versiegegevens tienmaal aantikken en onbekende bronnen inschakelen voor de test" />
+
+[Officiële Android Auto-testinstructies / Official testing instructions](https://developer.android.com/training/cars/testing#test-real-vehicles)
 
 ## Screenshots / Aperçu / Preview
 
-| Android — telefoon / téléphone / phone | Android Auto — voorbeeld / concept |
+| Android — telefoon / téléphone / phone | Android Auto — ontwerpvoorbeeld / concept |
 | :---: | :---: |
-| <img src="./phone-player.webp" width="260" alt="Retro Club Drive cassette player on Android" /> | <img src="./android-auto-concept.png" width="540" alt="Illustrative Android Auto cassette player in a car" /> |
-| Echte screenshot van een eerdere appversie / Capture réelle d'une version antérieure / Real screenshot of an earlier app version. | Ontwerpvoorbeeld, geen foto van de werkende app / Illustration, pas une capture réelle / Design concept, not a live screenshot. |
-
-De actuele weergave kan afwijken. Android Auto bepaalt de indeling en bediening. / L'affichage réel peut varier selon le véhicule. / Actual display and controls vary by vehicle and Android Auto version.
-
-## Android Auto — 10 × versie / version
-
-<img src="./android-auto-setup.png" width="900" alt="Illustrated guide: tap Version once, tap version and permission information ten times, confirm, then enable Unknown sources for sideload testing in Developer settings and reconnect while parked" />
-
-**NL:** Open op je gsm de Android Auto-instellingen. Ga naar **Over → Versie**, tik eenmaal om de informatie uit te klappen, tik daarna **10 keer** op de versie- en machtigingsinformatie en bevestig met OK. Open **⋮ → Ontwikkelaarsinstellingen → Onbekende bronnen** voor de sideload-test. Verbind opnieuw en controleer Launcher aanpassen. Test geparkeerd.
-
-**FR :** Dans les paramètres Android Auto du téléphone, ouvrez **À propos → Version**, puis touchez **10 fois** les informations sur les versions et autorisations. Confirmez avec OK. Dans **⋮ → Paramètres développeur**, activez **Sources inconnues** pour le test, reconnectez le téléphone et testez à l'arrêt.
-
-**EN:** In Android Auto settings, open **About → Version** to expand the details. Tap the **version and permission information 10 times**, confirm OK, then choose **⋮ → Developer settings → Unknown sources** for sideload testing. Reconnect and check Customize launcher. Test while parked.
-
-[Official Android Auto testing instructions](https://developer.android.com/training/cars/testing#test-real-vehicles) · Schéma illustratif / Schematic guide — disable developer options when no longer needed.
+| <img src="./phone-player.webp" width="260" alt="Retro Club Drive cassette player" /> | <img src="./android-auto-concept.png" width="540" alt="Illustrative Android Auto concept" /> |
+| Echte screenshot van een eerdere appversie / Capture réelle d'une version antérieure / Real earlier screenshot. | Illustratie, geen echte screenshot / Illustration, pas une capture réelle / Design concept, not a live screenshot. |
 
 ## Nederlands
 
-- Kies in **Menu → Streaming-speler** tussen de bestaande webspeler (standaard) en de eigen Media3-speler. Bij een expliciet gekozen individuele set kan Media3 tijdens een tijdelijke, officieel toegestane download afspelen. Na afloop, stoppen of vervangen: favorieten blijven bewaard in Mijn sets; andere tijdelijke audiobestanden worden verwijderd. Onderbroken favoriete sets blijven als gedeeltelijke download bewaard en zijn handmatig te hervatten. Geen tweede download. Achtergebleven niet-favoriete tijdelijke data wordt bij de volgende appstart opgeruimd.
-- Mijn sets: afzonderlijk bewaarde downloads, offline afspelen, hervatten, favorieten en verwijderen. Geen bulkdownloads of automatische downloads; één transfer tegelijk, met aanvraaginterval en serverbackoff.
+- Webspeler (standaard) of eigen speler voor individueel gekozen sets; een tijdelijke, officieel toegestane download kan tijdens het binnenkomen afspelen. Pauze wist deze niet na twee minuten. Bij afloop, stoppen, vervangen of afsluiten wordt tijdelijke audio opgeruimd; favorieten blijven in Mijn sets.
+- Mijn sets: offline luisteren, favorieten, hervatten van gedeeltelijke downloads en verwijderen. Geen bulk- of automatische downloads; één transfer tegelijk, met aanvraaginterval en serverbackoff.
 - Retro cassette, LED-setnaam, clubfoto/flyer indien beschikbaar, instelbare Android Auto-hoes, vijfbandige equalizer, downloadstatus en snelheid, audio-uitgangskeuze, NL/FR/EN.
-- Nonstop en Tijdcapsule blijven de bestaande aparte webmodi. De native streamingkeuze geldt voor individuele sets op telefoon en Android Auto. De auto bepaalt de presentatie en beschikbare knoppen.
-
-### Installeren
-1. Download de APK uit de nieuwste release en installeer deze op Android 9 of hoger. Sta zo nodig tijdelijk installatie uit deze bron toe; trek de toestemming daarna weer in.
-2. De APK werkt als update van v1.0.1/v1.0.2 en de overeenkomstig ondertekende 2.x-testbuilds. v1.0.0 blijft afzonderlijk geïnstalleerd; stop het oude exemplaar.
-3. Voor sideload in Android Auto: tik tienmaal op de versiegegevens in de instellingen van Android Auto, kies ⋮ → Ontwikkelaarsinstellingen → Onbekende bronnen. Verbind opnieuw en controleer Launcher aanpassen.
-4. Configureer en test terwijl je geparkeerd staat. De equalizer en audio-uitgang hangen af van toestel en auto.
+- Nonstop en Tijdcapsule blijven afzonderlijke webmodi. De auto bepaalt de presentatie en beschikbare knoppen.
 
 ## Français
 
-- Menu → Lecteur de streaming : lecteur web existant (par défaut) ou lecteur natif Media3. Pour chaque set choisi explicitement, un téléchargement temporaire autorisé permet la lecture au fur et à mesure ; à la fin, à l’arrêt ou au remplacement, les favoris sont conservés dans Mes sets et les autres données temporaires sont supprimées. Les favoris interrompus restent des téléchargements partiels à reprendre manuellement, sans second téléchargement pour la conservation.
-- Mes sets : téléchargements conservés séparément, lecture hors ligne, favoris, reprise et suppression. Pas de téléchargement automatique ou en masse. Un seul transfert à la fois, délai et attente imposés par le serveur respectés.
-- Cassette rétro, titre LED, photo/flyer disponible, pochette Android Auto, égaliseur cinq bandes, progression/vitesse et sortie audio. Nonstop et Capsule temporelle restent des modes web séparés.
-- Installation : téléchargez l'APK de la dernière version (Android 9+). Autorisez temporairement l'installation depuis cette source si nécessaire. Pour Android Auto, touchez dix fois les informations de version dans ses paramètres, activez Sources inconnues dans les paramètres développeur, puis reconnectez le téléphone. Testez à l'arrêt.
-- Mise à jour des versions v1.0.1/v1.0.2 et 2.x signées avec la même clé ; v1.0.0 reste une installation séparée.
+**Installation :** téléchargez l'APK v2.5.0 (Android 9+). Nouvelle signature et nouveau nom de paquet : installez cette version à côté de l'ancienne ; les favoris, réglages et téléchargements ne sont pas migrés automatiquement. Ne supprimez pas l'ancienne avant vérification.
+
+- Lecteur web ou natif ; lecture des sets sélectionnés individuellement pendant leur téléchargement autorisé. Une pause de deux minutes ne supprime plus le fichier temporaire. Reprise améliorée après réouverture et interruption audio temporaire.
+- Mes sets : favoris, lecture hors ligne, reprise des téléchargements partiels. Un seul transfert à la fois, sans téléchargement automatique ni en masse. Cassette rétro, égaliseur, progression et sortie audio. Nonstop et Capsule temporelle restent des modes web séparés.
+- Android Auto : dans les paramètres du téléphone, ouvrez **À propos → Version**, puis touchez dix fois les informations de version et autorisations. Confirmez avec OK, activez **Sources inconnues** dans les paramètres développeur pour le test et reconnectez le téléphone. Testez à l'arrêt.
+- Préversion : essais sur téléphone et Android Auto encore à confirmer.
 
 ## English
 
-- Menu → Streaming player: existing web player (default) or native Media3 player. An individually selected set can play during its explicitly authorized temporary download. On end, stop or replacement, favorites are kept in My sets; other temporary audio is deleted. Interrupted favorites remain as partial downloads for manual resumption. Retention requires no second download. Orphaned non-favorite temporary data is cleaned on the next launch.
-- My sets: separately saved downloads, offline playback, favorites, resume and deletion. No automated or bulk downloads; one transfer, request interval and server backoff.
-- Retro cassette, LED set title, available club photo/flyer, Android Auto cover, five-band EQ, download speed/progress and audio output picker. Nonstop and Time Capsule remain separate web modes.
-- Install the APK from the latest release on Android 9+. Temporarily allow installation from this source if prompted. For Android Auto sideloading, tap version information ten times in Android Auto settings, enable Unknown sources in Developer settings, reconnect the phone and check Customize launcher. Configure and test while parked.
-- Updates v1.0.1/v1.0.2 and 2.x builds with the same signing certificate; v1.0.0 is a separate installation.
+**Installation:** download the v2.5.0 APK (Android 9+). New signing certificate and package name: install alongside the previous app; favorites, settings and downloads are not automatically migrated. Keep the old app until you have verified the new one.
 
-## Privacy, build & status
+- Web or native player; play individually selected sets during an explicitly authorized download. Two-minute pauses no longer remove temporary audio. Improved resumption after reopening and temporary audio interruptions.
+- My sets: saved favorites, offline playback, resumable partial downloads. One transfer at a time; no automated or bulk downloads. Retro cassette, EQ, progress and audio output picker. Nonstop and Time Capsule remain separate web modes.
+- Android Auto: open **About → Version** in Android Auto settings, tap the version and permission information ten times, confirm, then enable **Unknown sources** in Developer settings for sideload testing. Reconnect and check Customize launcher. Test while parked.
+- Pre-release: real phone and Android Auto testing is still pending.
 
-- No bundled audio. Downloads are limited to explicitly selected sets using the official authorization flow. Please follow RetroHouse's download/sharing terms. Audio source URLs and cookies are not retained in the local set index.
-- Preferences, favourites, history and selected local audio remain on the device. Existing traffic throttling and catalog/artwork caching are retained.
-- The APK is a signed sideload release; not a Google Play release. Build, APK signature and local automated checks passed. Live RetroHouse playback, real-device cleanup and exact Android Auto display are not independently validated by those tests.
-- The complete buildable Android project is in the release's named source ZIP. Extract it, install a JDK and Android SDK platform 35/build-tools 35.0.0, set ANDROID_HOME and run `./gradlew :app:assembleDebug` (or `./build.sh`). Use the original signing key to update an existing installation. Signing keys are not included. Native package: `be.vv4r3zg0d.globedrive.test`. Run `bash tests/run-host-tests.sh` for local checks.
+## Privacy, source & status
+
+- No bundled audio; downloads are limited to individually selected sets through the authorized flow. Follow RetroHouse's terms. Preferences, favorites and audio remain on the device. Source URLs and cookies are not retained in the set index.
+- The full buildable Android project is available in the named **source ZIP** above. GitHub's automatic Source code archives contain only this repository snapshot (README and images), not the full project. APKs and source ZIPs are distributed as release assets, not committed to main.
+- Build, APK signature verification and local automated tests passed. Full Android Lint could not run because a dependency was unavailable. Real-device playback and Android Auto are not yet validated. Not a Google Play release.
+- Release package: `be.vv4r3zg0d.globedrive`. Release signing keys are not distributed. See the included build instructions and tests in the source ZIP.
+
+## Met dank aan RetroHouse / Remerciements / Acknowledgements
+
+**NL:** Met oprechte dank aan het RetroHouse-team voor het bewaren en toegankelijk maken van de Belgische clubgeschiedenis, de prachtige sets, flyers en foto's. Bezoek [retrohouse.net](https://retrohouse.net/)! Retro Club Drive is een onafhankelijk hobbyproject door **vv4r3zg0d**, niet verbonden aan of goedgekeurd door RetroHouse. Alle rechten blijven bij hun respectieve rechthebbenden.
+
+**FR :** Merci à l'équipe RetroHouse pour la préservation et le partage de l'histoire des clubs belges. Ce projet amateur indépendant n'est ni affilié à RetroHouse ni approuvé par celui-ci. Tous les droits restent à leurs titulaires respectifs.
+
+**EN:** Sincere thanks to the RetroHouse team for preserving and sharing Belgian club history. This independent hobby project is not affiliated with or endorsed by RetroHouse. All rights remain with their respective owners.
